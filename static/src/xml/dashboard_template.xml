@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<t t-name="bd_dashboard.Dashboard">
+    <div class="bd-dashboard-container">
+        <h1>Welcome to BD Dashboard</h1>
+        <div class="bd-dashboard-cards">
+            <div class="bd-card">
+                <h2>Total Users</h2>
+                <p>1000</p>
+            </div>
+            <div class="bd-card">
+                <h2>Total Products</h2>
+                <p>250</p>
+            </div>
+        </div>
+
+        <table id="reportTable" class="table table-bordered" style="margin-top:20px;">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Value 1</th>
+                    <th>Value 2</th>
+                    <th>Value 3</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+                <!-- JS will populate this -->
+            </tbody>
+        </table>
+
+        <div class="dashboard-buttons" style="margin-top:10px;">
+            <button type="button" class="btn-refresh">Refresh</button>
+            <button type="button" class="btn-export">Export CSV</button>
+            <button type="button" class="btn-print">Print</button>
+        </div>
+    </div>
+</t>
